@@ -1,0 +1,78 @@
+.profile-view,
+.salutation {
+  width: 100%;
+  height: 45vh;
+}
+
+.salutation {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.profile-view {
+  position: fixed;
+  top: 3rem;
+  left: 0;
+  z-index: -1;
+}
+
+.banner {
+  background: linear-gradient(
+    to bottom right,
+    rgba(9, 9, 9, 0.9),
+    rgba(39, 39, 42, 0.9)
+  );
+}
+
+
+
+.salutation p {
+  margin-bottom: 5rem;
+  color: white;
+  font-size: 3rem;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.account-details {
+  background-color: white;
+}
+
+ul.main-ul,
+.sub-li {
+  display: flex;
+  margin: 0 0 1.5rem 2rem;
+}
+
+ul.main-ul {
+  margin-top: 1.5rem;
+}
+
+.sub-li {
+  justify-content: space-between;
+}
+
+.details-menu,
+.sub-li {
+  width: 25vw;
+  height: 20vh;
+}
+
+li {
+  list-style: none;
+  font-size: 0.95rem;
+  margin-top: 1.5rem;
+}
+
+.details-menu {
+  margin-top: 0;
+}
+
+li a {
+  color: black;
+}
+
+
